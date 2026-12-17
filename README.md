@@ -11,7 +11,7 @@
 如果这个小软件你觉得好，欢迎通过下面的链接支持作者（<b>不用花钱</b>，注册时你也会获得平台赠送的积分）：
 <ul>
 <li><a href="https://www.workbuddy.cn/events/invite?inviteCode=49mriwm8eb" target="_blank">WorkBuddy 邀请链接</a> —— 点击登录即注册，新用户得 2000 积分，每天免费领积分，还有大模型限时免费活动。</li>
-<li><a href="https://askgo.ai/" target="_blank">AskGo AI</a> —— 国内直连 GPT / Gemini / Claude，邀请码 <code>Z3WD6J</code>，每天免费积分，填写邀请码注册额外赠送 200 积分。<a href="https://askgo.io/" target="_blank">AskGo备用站</a>，<a href="https://www.baidu.com/s?wd=askgo" target="_blank">百度AskGo</a></li>
+<li><a href="https://askgo.ai/" target="_blank">AskGo AI</a> —— 直连 GPT / Gemini / Claude，邀请码 <code>Z3WD6J</code>，每天免费积分，填写邀请码注册额外赠送 200 积分。<a href="https://askgo.io/" target="_blank">AskGo备用站</a>，<a href="https://cn.bing.com/search?q=askgo%20ai" target="_blank">打不开则搜索 AskGo</a></li>
 </ul>
 </div>
 
@@ -44,6 +44,7 @@
 2. 在窗口上方选择模式；首次启动会提示当前为「直接删除」且不进回收站。
 3. 把文件或文件夹从资源管理器拖进窗口，松开即开始处理。
 4. 处理中可点「取消」；完成后窗口底部状态栏给出结果汇总。
+5. 右下角「中/EN」按钮一键切换界面语言（中文 / English），下次启动沿用；「关于」按钮查看商用联系邮箱、支持作者链接与许可信息。
 
 ## 已知限制
 
@@ -58,4 +59,6 @@
 
 完整条款以英文 [LICENSE](LICENSE) 为准；另附 [中文参考译文](LICENSE-中文参考.md) 便于理解，译文不具备法律效力，与英文冲突时以英文为准。
 
-商业授权与咨询请通过本项目 Issues 联系版权方（SheepBMD）。
+商用联系邮箱（首要）：`kingofkings@live.cn`、`9916897@qq.com`。也可通过本项目 Issues 联系版权方（SheepBMD）。
+
+纯文本说明见仓库根目录 `使用说明.txt`（记事本双击即开）。
